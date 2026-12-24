@@ -12,7 +12,9 @@ For Windows 10 or 11 (64-bit), with the game already installed. About 35 MB. No 
 1. Right-click the downloaded `GHSongLibrary.zip` and choose **Extract All**. Don't run it from inside the zip.
    Keep the folder somewhere of your own, such as Documents. In Program Files it can't update itself.
 2. Open the new folder and double-click **GH Song Library**. If Windows says "Windows protected your PC", click
-   **More info**, then **Run anyway**. The app isn't signed, so Windows doesn't know it.
+   **More info**, then **Run anyway**. The app isn't signed, so Windows doesn't know it. If it is blocked with no
+   **Run anyway**, that is Windows' Smart App Control, and the app can't run while it is on. Turning it off affects
+   your whole PC, so that is your call.
 3. Click **Choose game folder** and pick the folder that has `GHWT_Definitive.exe` in it.
 
 Already have the app? Press **Update app** inside it instead of downloading it again.
