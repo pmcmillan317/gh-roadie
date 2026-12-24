@@ -1,7 +1,46 @@
 # GH Song Library
 
-A song library app for Guitar Hero World Tour: Definitive Edition on Windows: see what is installed,
-find duplicates and problems, and get new songs. Unofficial, and not connected with the makers of the game,
-the mod or the song sites.
+Manage the songs in **Guitar Hero World Tour: Definitive Edition** on your PC: see what is installed, sort it into
+playlists, find and fix songs that cause trouble, and get new ones.
 
-The releases here are what the app's "Update app" button downloads.
+Unofficial, and not connected with the makers of the game, the mod or the song sites. It comes with no songs.
+
+## [⬇ Download GH Song Library](https://github.com/pmcmillan317/gh-song-library/releases/latest/download/GHSongLibrary.zip)
+
+For Windows 10 or 11 (64-bit), with the game already installed. About 35 MB. No account or login is needed.
+
+1. Right-click the downloaded `GHSongLibrary.zip` and choose **Extract All**. Don't run it from inside the zip.
+   Keep the folder somewhere of your own, such as Documents. In Program Files it can't update itself.
+2. Open the new folder and double-click **GH Song Library**. If Windows says "Windows protected your PC", click
+   **More info**, then **Run anyway**. The app isn't signed, so Windows doesn't know it.
+3. Click **Choose game folder** and pick the folder that has `GHWT_Definitive.exe` in it.
+
+Already have the app? Press **Update app** inside it instead of downloading it again.
+
+## Before you start
+
+- **Copy the game's `DATA\MODS` folder somewhere safe first.** The app repairs songs as soon as it reads them, and
+  adds up to two small mods of its own that stop two crashes in the game. Original note files are kept, so a repair
+  to the notes can be undone; a folder name or title it changed stays changed. You can turn the repairing off under
+  **Settings**.
+- While the game is running, the app changes no songs.
+- It has been tried on one PC, with Definitive Edition 1.4.3.5. Yours may behave differently.
+
+## What it does
+
+- Lists your songs, says what is wrong with them, and fixes many of those problems.
+- Sorts songs into the game's playlists, and suggests some.
+- Gets songs from Chorus Encore (nothing to set up) and from the GHWT:DE community Google Drive. To search the Drive
+  in the app you need a free Google key. Without one, download a song from the Drive in your browser, one song's
+  folder at a time, and the app offers to install it.
+- Installs song files (.zip, .7z, .rar, .sng) that you drop on it.
+- Starts the game, and runs the game's own updater.
+
+The **Help** button in the app, and `README.txt` in the download, answer common questions.
+
+## Problems
+
+Press **Help**, then **Copy details for help**, and paste that into a
+[new issue](https://github.com/pmcmillan317/gh-song-library/issues). Anyone can read issues, so look it over first.
+
+On the releases page, `GHSongLibrary-update.zip` is what **Update app** downloads. It doesn't run on its own.
