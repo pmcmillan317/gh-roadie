@@ -22,7 +22,7 @@ Already have the app? Press **Update app** inside it instead of downloading it a
 ## Before you start
 
 - **Copy the game's `DATA\MODS` folder somewhere safe first.** The app repairs songs as soon as it reads them, and
-  adds up to two small mods of its own that stop two crashes in the game. Original note files are kept, so a repair
+  adds up to three small mods of its own that stop three crashes in the game. Original note files are kept, so a repair
   to the notes can be undone; a folder name or title it changed stays changed. You can turn the repairing off under
   **Settings**.
 - While the game is running, the app changes no songs.
@@ -36,6 +36,7 @@ Already have the app? Press **Update app** inside it instead of downloading it a
   in the app you need a free Google key. Without one, download a song from the Drive in your browser, one song's
   folder at a time, and the app offers to install it.
 - Installs song files (.zip, .7z, .rar, .sng) that you drop on it.
+- Has an optional helper for Xbox One guitars and electronic drum kits (so far only the PDP RiffMaster for Xbox has been tried).
 - Starts the game, and runs the game's own updater.
 
 The **Help** button in the app, and `README.txt` in the download, answer common questions.
