@@ -2,7 +2,7 @@
 
 **Songs, fixes and instrument setup for Definitive Edition**
 
-Formerly GH Song Library. Already have it? Press **Update app** in the app. Your settings and songs stay.
+Formerly GH Song Library.
 
 Manage the songs in **Guitar Hero World Tour: Definitive Edition** on your PC: see what is installed, sort it into
 playlists, find and fix songs that cause trouble, and get new ones.
