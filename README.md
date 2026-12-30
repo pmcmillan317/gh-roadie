@@ -43,6 +43,7 @@ kept in a folder whose name has letters from another alphabet, download GH Roadi
 - Installs song files (.zip, .7z, .rar, .sng) that you drop on it.
 - Adds, lists and switches off mods that are not songs: characters, instruments, venues and others.
 - Checks your game folder for missing files and other things that can stop the game or a controller working.
+- If you like, puts a star after the songs you can sing, in the game's own song list.
 - Has an optional helper for Xbox One guitars and electronic drum kits (so far only the PDP RiffMaster for Xbox has been tried). The app downloads it when you check what's plugged in or install it.
 - Starts the game, and runs the game's own updater.
 
