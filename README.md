@@ -41,7 +41,7 @@ kept in a folder whose name has letters from another alphabet, download GH Roadi
   in the app you need a free Google key. Without one, download a song from the Drive in your browser, one song's
   folder at a time, and the app offers to install it.
 - Installs song files (.zip, .7z, .rar, .sng) that you drop on it.
-- Has an optional helper for Xbox One guitars and electronic drum kits (so far only the PDP RiffMaster for Xbox has been tried).
+- Has an optional helper for Xbox One guitars and electronic drum kits (so far only the PDP RiffMaster for Xbox has been tried). The app downloads it when you check what's plugged in or install it.
 - Starts the game, and runs the game's own updater.
 
 The **Help** button in the app, and `README.txt` in the download, answer common questions.
@@ -53,3 +53,4 @@ Press **Help**, then **Copy details for help**, and paste that into a
 
 On the releases page, `GHSongLibrary-update.zip` is what **Update app** downloads. It doesn't run on its own.
 `GHSongLibrary.zip` is the same file as `GHRoadie.zip`, kept for links made before the app's name changed.
+`GHRoadie-helper.zip` is the optional helper. The app downloads it by itself, so you don't need to.
