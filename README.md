@@ -27,7 +27,7 @@ kept in a folder whose name has letters from another alphabet, download GH Roadi
 ## Before you start
 
 - **Copy the game's `DATA\MODS` folder somewhere safe first.** The app repairs songs as soon as it reads them, and
-  adds up to four small mods of its own that stop three crashes and a freeze in the game. Original note files are kept,
+  adds small mods of its own that stop three crashes and a freeze in the game. Original note files are kept,
   so a repair to the notes can be undone; a folder name, title or artist it changed stays changed. You can turn the repairing off under
   **Settings**.
 - While the game is running, the app changes no songs.
@@ -41,7 +41,7 @@ kept in a folder whose name has letters from another alphabet, download GH Roadi
   in the app you need a free Google key. Without one, download a song from the Drive in your browser, one song's
   folder at a time, and the app offers to install it.
 - Installs song files (.zip, .7z, .rar, .sng) that you drop on it.
-- Adds, lists and switches off mods that are not songs: characters, instruments, venues and others.
+- Adds mods that are not songs, and switches your character and venue mods off and on.
 - Checks your game folder for missing files and other things that can stop the game or a controller working.
 - If you like, puts a star after the songs you can sing, in the game's own song list.
 - Has an optional helper for Xbox One guitars and electronic drum kits (so far only the PDP RiffMaster for Xbox has been tried). The app downloads it when you check what's plugged in or install it.
