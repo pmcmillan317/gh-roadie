@@ -43,7 +43,7 @@ kept in a folder whose name has letters from another alphabet, download GH Roadi
   folder at a time, and the app offers to install it.
 - Installs song files (.zip, .7z, .rar, .sng) that you drop on it.
 - Switches characters and venues off and on, both the ones you added and the ones that come with
-  the game. The game needs at least four characters and one venue, any you like as long as each instrument is covered. Sorts and filters the list, and deletes the ones
+  the game. The game needs at least four characters and one venue, any you like as long as each instrument is covered. Sorts and filters the list, makes added characters smaller or bigger, and deletes the ones
   you added (to the Recycle Bin).
 - Searches GameBanana, and the community Drive with a free Google key, for characters and venues that players have
   made, and adds the one you pick. It adds other mods you drop on it, too.
