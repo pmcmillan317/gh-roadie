@@ -27,8 +27,8 @@ kept in a folder whose name has letters from another alphabet, download GH Roadi
 ## Before you start
 
 - **Copy the game's `DATA\MODS` folder somewhere safe first.** The app repairs songs as soon as it reads them, and
-  adds small mods of its own that stop three crashes and a freeze in the game, and keep Random off Quebec City, which
-  can freeze it. Original note files are kept,
+  adds small mods of its own that stop three crashes and a freeze in the game, show the character pictures the game
+  leaves out, and keep Random off Quebec City, which can freeze it. Original note files are kept,
   so a repair to the notes can be undone; a folder name, title or artist it changed stays changed. You can turn the repairing off under
   **Settings**.
 - While the game is running, the app changes no songs.
